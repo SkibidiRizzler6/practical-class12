@@ -1,0 +1,75 @@
+[Cardiology]
+Dr. Aaron Glassman
+Dr. Audrey Lim
+Dr. Marcus Andrews
+Dr. Neil Melendez
+Dr. Claire Browne
+Dr. Jared Kalu
+Dr. Morgan Reznick
+
+[Surgery]
+Dr. Shaun Murphy
+Dr. Alex Park
+Dr. Jordan Allen
+Dr. Asher Wolke
+Dr. Daniel Perez
+Dr. Enrique Guerin
+
+[Pediatrics]
+Dr. Glassman Aaron
+Dr. Murphy Shaun
+Dr. Reznick Morgan
+Dr. Park Alex
+Dr. Lim Audrey
+Dr. Browne Claire
+
+[Neurology]
+Dr. Aaron G.
+Dr. Shaun M.
+Dr. Neil M.
+Dr. Audrey L.
+Dr. Morgan R.
+Dr. Claire B.
+Dr. Jared K.
+Dr. Alex P.
+
+[Oncology]
+Dr. Marcus A.
+Dr. Aaron G.
+Dr. Neil Melendez
+Dr. Audrey Lim
+Dr. Jordan Allen
+Dr. Asher Wolke
+
+[Orthopedics]
+Dr. Alex Park
+Dr. Morgan Reznick
+Dr. Jared Kalu
+Dr. Daniel Perez
+Dr. Enrique Guerin
+Dr. Claire Browne
+Dr. Jordan Allen
+
+[Emergency]
+Dr. Shaun Murphy
+Dr. Alex Park
+Dr. Morgan Reznick
+Dr. Claire Browne
+Dr. Jared Kalu
+Dr. Neil Melendez
+Dr. Audrey Lim
+Dr. Jordan Allen
+
+[Radiology]
+Dr. Aaron Glassman
+Dr. Marcus Andrews
+Dr. Asher Wolke
+Dr. Daniel Perez
+Dr. Enrique Guerin
+
+[Pathology]
+Dr. Audrey Lim
+Dr. Morgan Reznick
+Dr. Claire Browne
+Dr. Jared Kalu
+Dr. Alex Park

@@ -1,0 +1,7 @@
+Heart Bypass=4.2
+Brain Surgery=6.5
+Kidney Transplant=3.8
+Appendectomy=0.5
+Cesarean Section=1.2
+Gallbladder Removal=0.8
+Fracture Treatment=0.2

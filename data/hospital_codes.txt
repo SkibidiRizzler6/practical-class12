@@ -1,0 +1,14 @@
+Code Blue|blue|Cardiac Arrest
+Code Red|red|Fire Emergency
+Code Pink|magenta|Infant Abduction
+Code Orange|yellow|Hazmat Incident
+Code Silver|white|Active Shooter
+Code Yellow|yellow|Bomb Threat
+Code Black|white|Bomb Threat
+Code Purple|magenta|Hostage Situation
+Code Green|green|Emergency Evacuation
+Code White|white|Pediatric Emergency
+Code Brown|yellow|Severe Weather
+Code Gray|white|Combative Person
+Code Triage|cyan|Mass Casualty Incident
+Code Amber|yellow|Missing Patient

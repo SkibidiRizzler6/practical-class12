@@ -1,0 +1,249 @@
+[Lea Dilallo]
+bed=A-101
+balance=15000
+procedure=Appendectomy
+discharge=2025-12-01
+next_of_kin=Shaun Murphy
+dnr=No
+seizure_warning=No
+allergies=None
+
+[Steve Murphy]
+bed=B-205
+balance=45000
+procedure=Heart Bypass
+discharge=2025-12-15
+next_of_kin=Janet Murphy
+dnr=No
+seizure_warning=No
+allergies=Penicillin
+
+[Jessica Preston]
+bed=C-310
+balance=8000
+procedure=Gallbladder Removal
+discharge=2025-11-28
+next_of_kin=Mark Preston
+dnr=No
+seizure_warning=No
+allergies=None
+
+[Kenny]
+bed=A-102
+balance=120000
+procedure=Brain Surgery
+discharge=2025-12-20
+next_of_kin=Unknown
+dnr=No
+seizure_warning=Yes
+allergies=None
+
+[Evan]
+bed=D-405
+balance=5000
+procedure=Fracture Treatment
+discharge=2025-11-27
+next_of_kin=Sarah Evan
+dnr=No
+seizure_warning=No
+allergies=Latex
+
+[Charlie]
+bed=B-201
+balance=30000
+procedure=Kidney Transplant
+discharge=2025-12-10
+next_of_kin=Emma Charlie
+dnr=Yes
+seizure_warning=No
+allergies=None
+
+[Mia]
+bed=C-315
+balance=12000
+procedure=Cesarean Section
+discharge=2025-11-30
+next_of_kin=John Mia
+dnr=No
+seizure_warning=No
+allergies=None
+
+[Sophie]
+bed=A-105
+balance=22000
+procedure=Heart Bypass
+discharge=2025-12-08
+next_of_kin=Robert Sophie
+dnr=Yes
+seizure_warning=No
+allergies=Aspirin
+
+[David Chen]
+bed=B-210
+balance=18000
+procedure=Appendectomy
+discharge=2025-12-03
+next_of_kin=Lisa Chen
+dnr=No
+seizure_warning=No
+allergies=None
+
+[Maria Garcia]
+bed=C-320
+balance=95000
+procedure=Brain Surgery
+discharge=2025-12-18
+next_of_kin=Carlos Garcia
+dnr=No
+seizure_warning=Yes
+allergies=Sulfa drugs
+
+[James Wilson]
+bed=D-410
+balance=7500
+procedure=Fracture Treatment
+discharge=2025-11-29
+next_of_kin=Mary Wilson
+dnr=No
+seizure_warning=No
+allergies=None
+
+[Emily Brown]
+bed=A-110
+balance=35000
+procedure=Kidney Transplant
+discharge=2025-12-12
+next_of_kin=Thomas Brown
+dnr=No
+seizure_warning=No
+allergies=Iodine
+
+[Robert Taylor]
+bed=B-215
+balance=9000
+procedure=Gallbladder Removal
+discharge=2025-12-02
+next_of_kin=Susan Taylor
+dnr=No
+seizure_warning=No
+allergies=None
+
+[Lisa Anderson]
+bed=C-325
+balance=13500
+procedure=Cesarean Section
+discharge=2025-12-05
+next_of_kin=Mike Anderson
+dnr=No
+seizure_warning=No
+allergies=None
+
+[Michael White]
+bed=D-415
+balance=42000
+procedure=Heart Bypass
+discharge=2025-12-14
+next_of_kin=Jennifer White
+dnr=Yes
+seizure_warning=No
+allergies=Penicillin
+
+[Sarah Johnson]
+bed=A-115
+balance=6800
+procedure=Appendectomy
+discharge=2025-11-30
+next_of_kin=David Johnson
+dnr=No
+seizure_warning=No
+allergies=None
+
+[Thomas Lee]
+bed=B-220
+balance=88000
+procedure=Brain Surgery
+discharge=2025-12-22
+next_of_kin=Grace Lee
+dnr=No
+seizure_warning=Yes
+allergies=None
+
+[Jennifer Martinez]
+bed=C-330
+balance=11000
+procedure=Gallbladder Removal
+discharge=2025-12-04
+next_of_kin=Jose Martinez
+dnr=No
+seizure_warning=No
+allergies=Latex
+
+[William Davis]
+bed=D-420
+balance=28000
+procedure=Kidney Transplant
+discharge=2025-12-11
+next_of_kin=Nancy Davis
+dnr=No
+seizure_warning=No
+allergies=None
+
+[Amanda Rodriguez]
+bed=A-120
+balance=14500
+procedure=Cesarean Section
+discharge=2025-12-06
+next_of_kin=Luis Rodriguez
+dnr=No
+seizure_warning=No
+allergies=None
+
+[Christopher Moore]
+bed=B-225
+balance=5200
+procedure=Fracture Treatment
+discharge=2025-11-28
+next_of_kin=Karen Moore
+dnr=No
+seizure_warning=No
+allergies=None
+
+[Patricia Harris]
+bed=C-335
+balance=39000
+procedure=Heart Bypass
+discharge=2025-12-13
+next_of_kin=George Harris
+dnr=Yes
+seizure_warning=No
+allergies=Aspirin
+
+[Daniel Clark]
+bed=D-425
+balance=7200
+procedure=Appendectomy
+discharge=2025-12-01
+next_of_kin=Betty Clark
+dnr=No
+seizure_warning=No
+allergies=None
+
+[Linda Lewis]
+bed=A-125
+balance=76000
+procedure=Brain Surgery
+discharge=2025-12-19
+next_of_kin=Paul Lewis
+dnr=No
+seizure_warning=Yes
+allergies=Sulfa drugs
+
+[Matthew Walker]
+bed=B-230
+balance=10500
+procedure=Gallbladder Removal
+discharge=2025-12-03
+next_of_kin=Helen Walker
+dnr=No
+seizure_warning=No
+allergies=None
